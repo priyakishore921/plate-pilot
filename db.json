@@ -1,0 +1,1105 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "Spaghetti Aglio e Olio",
+      "ingredients": [
+        {
+          "name": "spaghetti",
+          "quantity": "200g"
+        },
+        {
+          "name": "garlic",
+          "quantity": "4 cloves"
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1/4 cup"
+        },
+        {
+          "name": "red pepper flakes",
+          "quantity": "1 tsp"
+        },
+        {
+          "name": "parsley",
+          "quantity": "2 tbsp"
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste"
+        },
+        {
+          "name": "black pepper",
+          "quantity": "to taste"
+        }
+      ],
+      "process": [
+        "Cook spaghetti according to package instructions.",
+        "Sauté garlic in olive oil until fragrant and lightly golden.",
+        "Add red pepper flakes and cooked spaghetti, tossing to coat.",
+        "Stir in parsley, season with salt and pepper, then serve."
+      ],
+      "tags": [
+        "dinner",
+        "italian",
+        "pasta"
+      ],
+      "image": "spaghetti-aglio-e-olio.jpg",
+      "isFavorite": true
+    },
+    {
+      "id": "4",
+      "name": "Spaghetti Bolognese",
+      "ingredients": [
+        {
+          "name": "spaghetti",
+          "quantity": "200g"
+        },
+        {
+          "name": "ground beef",
+          "quantity": "300g"
+        },
+        {
+          "name": "tomato sauce",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "onion",
+          "quantity": "1"
+        },
+        {
+          "name": "garlic",
+          "quantity": "2 cloves"
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste"
+        },
+        {
+          "name": "black pepper",
+          "quantity": "to taste"
+        }
+      ],
+      "process": [
+        "Cook spaghetti according to package instructions.",
+        "Brown the ground beef with chopped onion and garlic.",
+        "Add tomato sauce, simmer for 10 minutes, then season.",
+        "Serve sauce over spaghetti."
+      ],
+      "tags": [
+        "dinner",
+        "italian",
+        "pasta"
+      ],
+      "image": "spaghetti-bolognese.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "2",
+      "name": "Chicken Stir-Fry",
+      "ingredients": [
+        {
+          "name": "chicken breast",
+          "quantity": "400g"
+        },
+        {
+          "name": "soy sauce",
+          "quantity": "3 tbsp"
+        },
+        {
+          "name": "sesame oil",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "garlic",
+          "quantity": "2 cloves"
+        },
+        {
+          "name": "ginger",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "bell peppers",
+          "quantity": "2"
+        },
+        {
+          "name": "broccoli",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "green onions",
+          "quantity": "2"
+        }
+      ],
+      "process": [
+        "Marinate sliced chicken in soy sauce, sesame oil, garlic, and ginger.",
+        "Stir-fry chicken until cooked through.",
+        "Add vegetables and cook until tender-crisp.",
+        "Garnish with green onions and serve over rice."
+      ],
+      "tags": [
+        "dinner",
+        "asian",
+        "stir-fry"
+      ],
+      "image": "chicken-stir-fry.jpg",
+      "isFavorite": true
+    },
+    {
+      "id": "3",
+      "name": "Avocado Toast",
+      "ingredients": [
+        {
+          "name": "bread",
+          "quantity": "2 slices"
+        },
+        {
+          "name": "ripe avocado",
+          "quantity": "1"
+        },
+        {
+          "name": "lemon juice",
+          "quantity": "1 tsp"
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste"
+        },
+        {
+          "name": "pepper",
+          "quantity": "to taste"
+        },
+        {
+          "name": "red pepper flakes",
+          "quantity": "a pinch"
+        }
+      ],
+      "process": [
+        "Toast the bread to desired crispness.",
+        "Mash avocado with lemon juice, salt, and pepper.",
+        "Spread avocado mix on toast and sprinkle with red pepper flakes."
+      ],
+      "tags": [
+        "breakfast",
+        "quick",
+        "vegetarian"
+      ],
+      "image": "avocado-toast.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "5",
+      "name": "Oatmeal with Berries",
+      "ingredients": [
+        {
+          "name": "oats",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "milk",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "berries",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "nuts",
+          "quantity": "2 tbsp"
+        }
+      ],
+      "process": [
+        "Cook oats in milk until creamy.",
+        "Top with berries, honey, and nuts."
+      ],
+      "tags": [
+        "breakfast",
+        "healthy",
+        "vegetarian"
+      ],
+      "image": "oatmeal-berries.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "6",
+      "name": "Greek Yogurt Parfait",
+      "ingredients": [
+        {
+          "name": "greek yogurt",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "granola",
+          "quantity": "1/4 cup"
+        },
+        {
+          "name": "berries",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "honey",
+          "quantity": "1 tbsp"
+        }
+      ],
+      "process": [
+        "Layer yogurt, granola, and berries in a glass.",
+        "Drizzle with honey."
+      ],
+      "tags": [
+        "breakfast",
+        "quick",
+        "healthy"
+      ],
+      "image": "yogurt-parfait.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "7",
+      "name": "Caesar Salad",
+      "ingredients": [
+        {
+          "name": "romaine lettuce",
+          "quantity": "2 cups"
+        },
+        {
+          "name": "croutons",
+          "quantity": "1/2 cup"
+        },
+        {
+          "name": "parmesan cheese",
+          "quantity": "1/4 cup"
+        },
+        {
+          "name": "caesar dressing",
+          "quantity": "2 tbsp"
+        },
+        {
+          "name": "chicken breast",
+          "quantity": "100g"
+        }
+      ],
+      "process": [
+        "Toss lettuce with dressing.",
+        "Add croutons, cheese, and grilled chicken.",
+        "Serve immediately."
+      ],
+      "tags": [
+        "lunch",
+        "salad",
+        "healthy"
+      ],
+      "image": "caesar-salad.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "8",
+      "name": "Turkey Sandwich",
+      "ingredients": [
+        {
+          "name": "bread",
+          "quantity": "2 slices"
+        },
+        {
+          "name": "turkey",
+          "quantity": "100g"
+        },
+        {
+          "name": "lettuce",
+          "quantity": "2 leaves"
+        },
+        {
+          "name": "tomato",
+          "quantity": "1 slice"
+        },
+        {
+          "name": "mayonnaise",
+          "quantity": "1 tbsp"
+        }
+      ],
+      "process": [
+        "Spread mayonnaise on bread.",
+        "Layer turkey, lettuce, and tomato.",
+        "Top with second slice of bread."
+      ],
+      "tags": [
+        "lunch",
+        "sandwich",
+        "quick"
+      ],
+      "image": "turkey-sandwich.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "9",
+      "name": "Tomato Soup",
+      "ingredients": [
+        {
+          "name": "tomatoes",
+          "quantity": "4"
+        },
+        {
+          "name": "onion",
+          "quantity": "1"
+        },
+        {
+          "name": "garlic",
+          "quantity": "2 cloves"
+        },
+        {
+          "name": "vegetable broth",
+          "quantity": "2 cups"
+        },
+        {
+          "name": "cream",
+          "quantity": "1/4 cup"
+        }
+      ],
+      "process": [
+        "Sauté onion and garlic.",
+        "Add tomatoes and broth, simmer.",
+        "Blend and stir in cream."
+      ],
+      "tags": [
+        "lunch",
+        "soup",
+        "vegetarian"
+      ],
+      "image": "tomato-soup.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "10",
+      "name": "Grilled Salmon",
+      "ingredients": [
+        {
+          "name": "salmon fillet",
+          "quantity": "200g"
+        },
+        {
+          "name": "lemon",
+          "quantity": "1"
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1 tbsp"
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste"
+        },
+        {
+          "name": "pepper",
+          "quantity": "to taste"
+        }
+      ],
+      "process": [
+        "Season salmon with salt, pepper, and olive oil.",
+        "Grill for 4-5 minutes per side.",
+        "Squeeze lemon over and serve."
+      ],
+      "tags": [
+        "dinner",
+        "fish",
+        "healthy"
+      ],
+      "image": "grilled-salmon.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "11",
+      "name": "Vegetable Stir-Fry",
+      "ingredients": [
+        {
+          "name": "broccoli",
+          "quantity": "1 cup"
+        },
+        {
+          "name": "bell peppers",
+          "quantity": "1"
+        },
+        {
+          "name": "carrots",
+          "quantity": "2"
+        },
+        {
+          "name": "soy sauce",
+          "quantity": "2 tbsp"
+        },
+        {
+          "name": "ginger",
+          "quantity": "1 tsp"
+        }
+      ],
+      "process": [
+        "Stir-fry vegetables in oil.",
+        "Add soy sauce and ginger.",
+        "Cook until tender."
+      ],
+      "tags": [
+        "dinner",
+        "vegetarian",
+        "asian"
+      ],
+      "image": "vegetable-stir-fry.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "9a70",
+      "name": "ABC",
+      "ingredients": [
+        {
+          "name": "Carrot",
+          "quantity": "1"
+        }
+      ],
+      "process": [
+        "chop carrot into small pieces"
+      ],
+      "tags": [
+        "Indian",
+        "Juice"
+      ],
+      "image": "",
+      "isFavorite": true
+    }
+  ],
+  "shoppingLists": [
+    {
+      "id": "1",
+      "name": "bell peppers",
+      "quantity": "5",
+      "checked": true,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 11,
+          "name": "Vegetable Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "berries",
+      "quantity": "2 cup",
+      "checked": true,
+      "recipes": [
+        {
+          "id": 5,
+          "name": "Oatmeal with Berries"
+        },
+        {
+          "id": 6,
+          "name": "Greek Yogurt Parfait"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "black pepper",
+      "quantity": "to taste",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "bread",
+      "quantity": "10 slices",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        },
+        {
+          "id": 8,
+          "name": "Turkey Sandwich"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "broccoli",
+      "quantity": "3 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 11,
+          "name": "Vegetable Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "caesar dressing",
+      "quantity": "6 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 7,
+          "name": "Caesar Salad"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "carrots",
+      "quantity": "2",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 11,
+          "name": "Vegetable Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "chicken breast",
+      "quantity": "1100g",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 7,
+          "name": "Caesar Salad"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "cream",
+      "quantity": "0.5 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 9,
+          "name": "Tomato Soup"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "croutons",
+      "quantity": "1.5 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 7,
+          "name": "Caesar Salad"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "garlic",
+      "quantity": "18 cloves",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        },
+        {
+          "id": 9,
+          "name": "Tomato Soup"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "ginger",
+      "quantity": "2 tbsp + 1 tsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 11,
+          "name": "Vegetable Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "granola",
+      "quantity": "0.5 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 6,
+          "name": "Greek Yogurt Parfait"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "greek yogurt",
+      "quantity": "2 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 6,
+          "name": "Greek Yogurt Parfait"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "green onions",
+      "quantity": "4",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "ground beef",
+      "quantity": "300g",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "honey",
+      "quantity": "4 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 5,
+          "name": "Oatmeal with Berries"
+        },
+        {
+          "id": 6,
+          "name": "Greek Yogurt Parfait"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "lemon",
+      "quantity": "1",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 10,
+          "name": "Grilled Salmon"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "lemon juice",
+      "quantity": "3 tsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "lettuce",
+      "quantity": "4 leaves",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 8,
+          "name": "Turkey Sandwich"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "name": "mayonnaise",
+      "quantity": "2 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 8,
+          "name": "Turkey Sandwich"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "milk",
+      "quantity": "2 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 5,
+          "name": "Oatmeal with Berries"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "nuts",
+      "quantity": "4 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 5,
+          "name": "Oatmeal with Berries"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "oats",
+      "quantity": "1 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 5,
+          "name": "Oatmeal with Berries"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "name": "olive oil",
+      "quantity": "0.5 cup + 2 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        },
+        {
+          "id": 10,
+          "name": "Grilled Salmon"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "name": "onion",
+      "quantity": "3",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        },
+        {
+          "id": 9,
+          "name": "Tomato Soup"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "parmesan cheese",
+      "quantity": "0.75 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 7,
+          "name": "Caesar Salad"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "name": "parsley",
+      "quantity": "4 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "name": "pepper",
+      "quantity": "to taste",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        },
+        {
+          "id": 10,
+          "name": "Grilled Salmon"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "name": "red pepper flakes",
+      "quantity": "3 pinches + 2 tsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "name": "ripe avocado",
+      "quantity": "3",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "name": "romaine lettuce",
+      "quantity": "6 cups",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 7,
+          "name": "Caesar Salad"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "name": "salmon fillet",
+      "quantity": "200g",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 10,
+          "name": "Grilled Salmon"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "name": "salt",
+      "quantity": "to taste",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 3,
+          "name": "Avocado Toast"
+        },
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        },
+        {
+          "id": 10,
+          "name": "Grilled Salmon"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "name": "sesame oil",
+      "quantity": "2 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "name": "soy sauce",
+      "quantity": "8 tbsp",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 2,
+          "name": "Chicken Stir-Fry"
+        },
+        {
+          "id": 11,
+          "name": "Vegetable Stir-Fry"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "name": "spaghetti",
+      "quantity": "600g",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 1,
+          "name": "Spaghetti Aglio e Olio"
+        },
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "name": "tomato",
+      "quantity": "2 slices",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 8,
+          "name": "Turkey Sandwich"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "name": "tomato sauce",
+      "quantity": "1 cup",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 4,
+          "name": "Spaghetti Bolognese"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "name": "tomatoes",
+      "quantity": "8",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 9,
+          "name": "Tomato Soup"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "name": "turkey",
+      "quantity": "200g",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 8,
+          "name": "Turkey Sandwich"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "name": "vegetable broth",
+      "quantity": "4 cups",
+      "checked": false,
+      "recipes": [
+        {
+          "id": 9,
+          "name": "Tomato Soup"
+        }
+      ]
+    }
+  ],
+  "mealPlan": {
+    "monday": {
+      "breakfast": 3,
+      "lunch": 7,
+      "dinner": 1
+    },
+    "tuesday": {
+      "breakfast": 5,
+      "lunch": 8,
+      "dinner": 2
+    },
+    "wednesday": {
+      "breakfast": 6,
+      "lunch": 9,
+      "dinner": 4
+    },
+    "thursday": {
+      "breakfast": 3,
+      "lunch": 7,
+      "dinner": 10
+    },
+    "friday": {
+      "breakfast": 5,
+      "lunch": 8,
+      "dinner": 11
+    },
+    "saturday": {
+      "breakfast": 6,
+      "lunch": 9,
+      "dinner": 1
+    },
+    "sunday": {
+      "breakfast": 3,
+      "lunch": 7,
+      "dinner": 2
+    }
+  },
+  "profile": {
+    "name": "typicode"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
